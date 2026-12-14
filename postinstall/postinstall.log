@@ -1,0 +1,6 @@
+#-----Set Kernel Parameters-----#
+#-----Set Limit security for directfn user-----#
+#-----Backing up pasword, shadow and group files-----#
+#-----Removing System Accounts which do not need-----#
+#-----Adding Directfn user named directfn-----#
+#-----Backing up inittab file-----#
